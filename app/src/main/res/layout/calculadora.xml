@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#01211E">
+
+    <TextView
+        android:id="@+id/textView7"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="101dp"
+        android:text="Calculadora simple"
+        android:textColor="#FBFAFA"
+        android:textSize="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/numero_2"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="27dp"
+        android:layout_marginEnd="20dp"
+        android:ems="10"
+        android:hint="Numero 2"
+        android:inputType="text"
+        android:textColor="#FFFCFC"
+        app:layout_constraintEnd_toStartOf="@+id/textView9"
+        app:layout_constraintStart_toEndOf="@+id/resultado"
+        app:layout_constraintTop_toBottomOf="@+id/textView7" />
+
+    <TextView
+        android:id="@+id/textView9"
+        android:layout_width="0dp"
+        android:layout_height="18dp"
+        android:layout_marginEnd="23dp"
+        android:text="="
+        android:textColor="#FFFFFF"
+        app:layout_constraintBaseline_toBaselineOf="@+id/numero_2"
+        app:layout_constraintEnd_toStartOf="@+id/operText"
+        app:layout_constraintStart_toEndOf="@+id/numero_2" />
+
+    <EditText
+        android:id="@+id/numero_1"
+        android:layout_width="0dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="50dp"
+        android:layout_marginEnd="16dp"
+        android:ems="10"
+        android:hint="numero 1"
+        android:inputType="text"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBaseline_toBaselineOf="@+id/resultado"
+        app:layout_constraintEnd_toStartOf="@+id/resultado"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/operText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="67dp"
+        android:textColor="#FFFFFF"
+        app:layout_constraintBaseline_toBaselineOf="@+id/textView9"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/textView9" />
+
+    <TextView
+        android:id="@+id/resultado"
+        android:layout_width="0dp"
+        android:layout_height="13dp"
+        android:layout_marginEnd="14dp"
+        android:textColor="#FDFDFD"
+        app:layout_constraintBaseline_toBaselineOf="@+id/numero_2"
+        app:layout_constraintEnd_toStartOf="@+id/numero_2"
+        app:layout_constraintStart_toEndOf="@+id/numero_1" />
+
+    <Button
+        android:id="@+id/restabtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="56dp"
+        android:backgroundTint="#FF5722"
+        android:text="-"
+        android:textSize="25dp"
+        app:cornerRadius="5dp"
+        app:layout_constraintStart_toEndOf="@+id/sumabtn"
+        app:layout_constraintTop_toTopOf="@+id/sumabtn" />
+
+    <Button
+        android:id="@+id/sumabtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="89dp"
+        android:layout_marginTop="110dp"
+        android:backgroundTint="#4CAF50"
+        android:text="+"
+        android:textSize="25dp"
+        app:cornerRadius="5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/numero_1" />
+
+    <Button
+        android:id="@+id/multbtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="#2196F3"
+        android:text="*"
+        android:textSize="25dp"
+        app:cornerRadius="5dp"
+        app:layout_constraintStart_toStartOf="@+id/sumabtn"
+        app:layout_constraintTop_toBottomOf="@+id/sumabtn" />
+
+    <Button
+        android:id="@+id/divbtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:text="/"
+        android:textSize="25dp"
+        app:cornerRadius="5dp"
+        app:layout_constraintStart_toStartOf="@+id/restabtn"
+        app:layout_constraintTop_toBottomOf="@+id/restabtn" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
